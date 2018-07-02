@@ -1,4 +1,4 @@
-GET /api/login
+POST /api/login
 
 POST /api/register
 
